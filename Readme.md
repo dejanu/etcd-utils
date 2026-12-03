@@ -2,7 +2,7 @@
 
 Image available at [dejanualex/etcd-utils](https://hub.docker.com/r/dejanualex/etcd-utils)
 
-The container does not run any etcd commands because it's entrypoint/command is meant to be overwritten. The image supports `linux/amd64` and `linux/arm64`. To test the etcdctl version:
+The container does not run any etcd commands because its entrypoint/command is meant to be overwritten. The image supports `linux/amd64` and `linux/arm64`. To test the etcdctl version:
 
 ```bash
 docker run --rm -it dejanualex/etcd-utils:latest version
@@ -52,7 +52,7 @@ etcdctl member list -w table
 
 ### How auto-TLS works
 
-The entrypoint detects k3s vs vanilla Kubernetes from cert directories under `/host` and injects `--endpoints`, `--cacert`, `--cert`, and `--key`. You only pass the `etcdctl` subcommand and flags.
+The entrypoint detects k3s vs. vanilla Kubernetes from cert directories under `/host` and injects `--endpoints`, `--cacert`, `--cert`, and `--key`. You only pass the `etcdctl` subcommand and flags.
 
 | Distribution | Cert directory on host | cacert | cert | key |
 |---|---|---|---|---|
